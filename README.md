@@ -1,11 +1,10 @@
 ---
 
-# 英語版 README (`README.md`)
+# README
 
 ```markdown
 # Music Genre Classification Using FFT Frequency Components (GTZAN Dataset)
 
-[日本語版 README はこちら (README_ja.md)](./README_ja.md)
 
 This repository contains a machine learning project that classifies music genres from raw audio files (WAV format) in the GTZAN Genre Collection. By extracting low-frequency amplitude spectra via Fast Fourier Transform (FFT), five different classification algorithms are tuned, evaluated, and compared.
 
