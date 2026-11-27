@@ -51,10 +51,10 @@ The performance of each model retrained on the full training set with its optima
 .
 ├── README.md                   # English README
 ├── README_ja.md                # Japanese README
-├── audio_classification.ipynb  # Jupyter Notebook containing code and analysis
+├── classify_genres.py  # Jupyter Notebook containing code and analysis
 └── data/
     └── genres/                 # GTZAN audio files (not included in repo)
-        ├── classical/
+        ├── classial/
         ├── jazz/
         ├── pop/
         └── rock/
@@ -106,7 +106,7 @@ GTZAN Genre Collection の音声データ（WAV形式）から高速フーリエ
 .
 ├── README.md               # 英語版README
 ├── README_ja.md            # 日本語版README
-├── audio_classification.ipynb  # 分析・実験用Jupyter Notebook
+├── classify_genres.py  # 分析・実験用Jupyter Notebook
 └── data/
     └── genres/             # GTZANデータセット配置ディレクトリ（リポジトリ外）
         ├── classical/
